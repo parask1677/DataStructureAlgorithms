@@ -1,0 +1,27 @@
+
+package Array;
+
+public class MissingNumberArray {
+
+    public static void MissingNum(int[] nums) {
+
+        int sum = 0;
+
+        for (int i = 0; i < nums.length; i++) {
+            sum = sum + nums[i];
+        }
+
+        int actualSum = ((nums.length + 1) * (nums.length + 2)) / 2;
+
+        int missingNum = actualSum - sum;
+
+        System.out.println("Missing Number: " + missingNum);
+    }
+
+    public static void main(String[] args) {
+
+        int[] nums = {1, 2, 4, 5};
+
+        MissingNum(nums);
+    }
+}
