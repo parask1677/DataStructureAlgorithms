@@ -1,0 +1,23 @@
+package String;
+
+public class Sustringfun {
+
+
+    static void main(String[] args) {
+
+        String sentence="batman";
+
+        String name=sentence.substring(0,3);
+        System.out.println(name);
+
+
+
+
+
+
+
+    }
+
+
+
+}
