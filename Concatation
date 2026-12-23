@@ -1,0 +1,28 @@
+package String;
+
+public class Concatation {
+
+
+   public static void main(String[]args) {
+
+
+     String fn="Paras";
+     String ln="Khomane";
+
+
+     String fulln=fn+"  "+ln;
+
+     System.out.println(fulln);
+
+
+     for(int i=0;i<fulln.length();i++){
+
+
+         System.out.println(fulln.charAt(i));
+     }
+
+
+    }
+
+
+}
