@@ -1,0 +1,84 @@
+package String;
+
+import javax.swing.plaf.synth.SynthTextAreaUI;
+import java.util.Locale;
+
+public class methodsOfStrings {
+
+
+   public  static void main(String[] args) {
+
+
+
+       //equalsIgnorecase check it equals but ignore capiatl or small size
+       String name="Java";
+       String sname="java";
+       System.out.println(name.equalsIgnoreCase(sname));
+
+       //toLowerCase() //it change to lower case
+       //toUppercase() // it change to uppercase
+       String name3="Ravana";
+       System.out.println(name3.toLowerCase());
+       System.out.println(name3.toUpperCase());
+
+       //trim used for remove space from the first word or next word
+       String raw="      myWorld";
+       String clean= raw.trim();
+       System.out.println(clean);
+
+      // startsWith() and endsWith() — Checks beginning or ending text
+       String file = "Resume.pdf";
+       System.out.println(file.startsWith("Res")); // Output: true
+       System.out.println(file.endsWith(".pdf"));  // Output: true
+
+
+       //replace it used for replacing text
+
+       String  captain ="We are Avengers";
+
+       String Dc= captain.replace("Avengers","Revengers");
+       System.out.println(Dc);
+
+
+       //Split () breaks string into an arrray;
+
+       String Data="Virat,Suresh,Jadeja";
+
+       String []  CricData = Data.split(",");
+
+       System.out.println(CricData[0]);
+       System.out.println(CricData[1]);
+       System.out.println(CricData[2]);
+
+
+       //check for empty and isBlank
+
+       String s1="";
+       String s2="  ";
+
+       System.out.println(s1.isEmpty());
+       System.out.println(s2.isEmpty());
+       System.out.println(s2.isBlank());
+
+        // convert it into string to character array
+       
+       String word="Ragnar";
+       char[] arr = word.toCharArray();
+       System.out.println(arr[0]);
+       System.out.println(arr[1]);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    }
+}
