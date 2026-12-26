@@ -1,0 +1,37 @@
+package Array;
+
+public class SlidingWindowMaxk {
+
+   public static void main(String[] args) {
+
+       int arr [] ={5,4,8,6,2,3,5,6,7};
+
+       int n = arr.length;
+       int w =4;
+
+       int current =0;
+
+       for(int i=0;i<w;i++){
+
+           current = current + arr[i];
+       }
+
+       int maxx = current;
+
+       for(int i=1;i<=n-w;i++){
+
+           current = current - arr[i -1] +arr[i+ w -1];
+
+           if(current > maxx){
+
+               maxx = current;
+           }
+
+       }
+       System.out.println("maximum element is :"+maxx);
+
+
+
+    }
+
+}
